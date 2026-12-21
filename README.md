@@ -51,7 +51,7 @@ Cloud, DevOps & Messaging
 Tools & IDEs
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio" alt="Development tools" />
 <img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="40" height="40" alt="Cursor" />
 </p>
 
